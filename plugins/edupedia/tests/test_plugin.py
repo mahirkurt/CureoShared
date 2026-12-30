@@ -19,9 +19,13 @@ def test_versions_match():
     assert versions == {entry["version"]}
 
 
+CARBON = "https://mcp.carbondesignsystem.com/mcp"
+
+
 def test_connectors_are_public_https_without_static_credentials():
     servers = _json(PLUGIN / ".mcp.json")["mcpServers"]
-    assert set(servers) == {"edupedia", "maarif-mufredat", "egitim-kaynak"}
+    assert set(servers) == {"edupedia", "maarif-mufredat", "egitim-kaynak", "carbon-mcp"}
+    assert servers.pop("carbon-mcp") == {"type": "http", "url": CARBON}
     for server in servers.values():
         assert set(server) == {"type", "url"}
         assert re.fullmatch(r"https://[a-z-]+\.cureonics\.com/mcp", server["url"])

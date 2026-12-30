@@ -3,7 +3,7 @@
 
     python3 plugins/edupedia/scripts/build_surfaces.py           # yaz
     python3 plugins/edupedia/scripts/build_surfaces.py --check   # bayat dosya varsa exit 1
-    python3 plugins/edupedia/scripts/build_surfaces.py --zip     # yaz + dist/edupedia-claude-ai.zip
+    python3 plugins/edupedia/scripts/build_surfaces.py --zip     # yaz + dist/edupedia-claude-ai.zip, dist/calisma-foyu.zip
 """
 from __future__ import annotations
 
@@ -59,6 +59,13 @@ def main() -> int:
         target.parent.mkdir(exist_ok=True)
         with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as zf:
             zf.writestr("edupedia/SKILL.md", files["surfaces/claude-ai/edupedia/SKILL.md"])
+        print(target)
+        target = PLUGIN / "dist/calisma-foyu.zip"
+        source = PLUGIN / "skills/calisma-foyu"
+        with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as zf:
+            for path in sorted(source.rglob("*")):
+                if path.is_file() and "__pycache__" not in path.parts:
+                    zf.write(path, Path("calisma-foyu") / path.relative_to(source))
         print(target)
     return 0
 
