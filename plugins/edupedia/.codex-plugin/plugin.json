@@ -1,6 +1,6 @@
 {
   "name": "edupedia",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Türkiye Yüzyılı Maarif Modeli kazanımlarına dayalı konu anlatımı, resmî şablona göre deneme sınavı ve baskıya hazır A4 çalışma föyü hazırlar. Edupedia MCP içeriği kalite kapılarından geçirir; föyler Carbon tasarımıyla PDF olarak üretilir.",
   "author": {
     "name": "Cureonics",
