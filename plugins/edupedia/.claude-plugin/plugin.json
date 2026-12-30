@@ -1,7 +1,7 @@
 {
   "name": "edupedia",
-  "version": "2.0.0",
-  "description": "Türkiye Yüzyılı Maarif Modeli kazanımlarına dayalı konu anlatımı ve resmî şablona göre deneme sınavı hazırlar. Edupedia MCP, materyali kalite kapılarından geçirir ve HTML, PDF veya DOCX indirme bağlantısı sağlar.",
+  "version": "2.1.0",
+  "description": "Türkiye Yüzyılı Maarif Modeli kazanımlarına dayalı konu anlatımı, resmî şablona göre deneme sınavı ve baskıya hazır A4 çalışma föyü hazırlar. Edupedia MCP içeriği kalite kapılarından geçirir; föyler Carbon tasarımıyla PDF olarak üretilir.",
   "author": {
     "name": "Cureonics",
     "url": "https://cureonics.com"
@@ -19,7 +19,9 @@
     "kazanim-izlenebilir",
     "lgs",
     "tyt",
-    "turkiye"
+    "turkiye",
+    "worksheet",
+    "calisma-foyu"
   ],
   "displayName": "Edupedia",
   "privacyPolicyUrl": "https://cureonics.com/mcp/privacy"

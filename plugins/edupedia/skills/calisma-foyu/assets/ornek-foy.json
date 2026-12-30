@@ -1,0 +1,233 @@
+{
+ "meta": {
+  "title": "Doğru Orantı",
+  "subtitle": "İki çokluğun birlikte nasıl büyüdüğünü gör.",
+  "subject": "Matematik",
+  "grade": "7. sınıf",
+  "lang": "tr",
+  "minutes": 60,
+  "goals": [
+   "Orantı sabitini bulursun",
+   "Tablodan grafiğe geçersin",
+   "Problemi iki yoldan çözersin"
+  ],
+  "hero": {
+   "pictogram": "bicycle"
+  }
+ },
+ "sections": [
+  {
+   "title": "Birlikte artan çokluklar",
+   "intro": "Biri iki katına çıkınca öteki de iki katına çıkar.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Bir bisikletli saatte 12 km yol alıyor. Süre uzadıkça yol da aynı oranda uzar."
+    },
+    {
+     "type": "figure",
+     "visual": {
+      "kind": "doubleline",
+      "top": "Süre",
+      "bottom": "Yol",
+      "pairs": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "1 sa",
+        "12 km"
+       ],
+       [
+        "3 sa",
+        "36 km"
+       ]
+      ],
+      "pos": [
+       0,
+       1,
+       3
+      ],
+      "hl": [
+       1
+      ],
+      "links": [
+       {
+        "from": 1,
+        "to": 2,
+        "label": "×3"
+       }
+      ],
+      "caption": "Süre üç katına çıkınca yol da üç katına çıkar."
+     }
+    },
+    {
+     "type": "rule",
+     "title": "Orantı sabiti",
+     "formula": "$$\\frac{y}{x}=k$$",
+     "text": "Oran hiç değişmiyorsa çokluklar doğru orantılıdır."
+    },
+    {
+     "type": "example",
+     "title": "Yol",
+     "problem": "Aynı hızla 5 saatte kaç km gider?",
+     "steps": [
+      {
+       "do": "$36 \\div 3 = 12$",
+       "why": "Bir saatteki yolu bulmak için."
+      },
+      {
+       "do": "$12 \\cdot 5 = 60$",
+       "why": "5 saat, 1 saatin 5 katıdır."
+      }
+     ],
+     "answer": "60 km",
+     "verify": "$60 \\div 5 = 12$",
+     "check": [
+      "36/3==12",
+      "12*5==60"
+     ]
+    },
+    {
+     "type": "guided",
+     "problem": "4 saatte kaç km?",
+     "steps": [
+      "$12 \\cdot 4 =$ [[48]]"
+     ],
+     "answer": "48 km",
+     "check": "12*4==48"
+    },
+    {
+     "type": "figure",
+     "visual": {
+      "kind": "carbon",
+      "chart": "SimpleBarChart",
+      "mm": 44,
+      "title": "Bir haftada gidilen yol (km), örnek veri",
+      "alt": "Yatay çubuk grafik: Can 36 km, Ece 24 km",
+      "data": [
+       {
+        "group": "Ece",
+        "value": 24
+       },
+       {
+        "group": "Can",
+        "value": 36
+       }
+      ],
+      "options": {
+       "axes": {
+        "left": {
+         "mapsTo": "group",
+         "scaleType": "labels"
+        },
+        "bottom": {
+         "mapsTo": "value",
+         "domain": [
+          0,
+          40
+         ]
+        }
+       },
+       "legend": {
+        "enabled": false
+       },
+       "color": {
+        "scale": {
+         "Ece": "#0043ce",
+         "Can": "#0043ce"
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "mistake",
+     "wrong": "Biri artıyorsa kesin orantılıdır.",
+     "right": "Oranın sabit olması gerekir.",
+     "because": "Yaş ve boy birlikte artar ama oranları sabit değildir."
+    }
+   ]
+  },
+  {
+   "title": "Sıra sende",
+   "blocks": [
+    {
+     "type": "exercises",
+     "title": "Alıştırmalar",
+     "items": [
+      {
+       "level": 1,
+       "q": "$\\frac{60}{40}$ kaçtır?",
+       "options": [
+        "0,5",
+        "1,5",
+        "2"
+       ],
+       "correct": 1,
+       "solution": "60'ı 40'a böl: $60 \\div 40 = 1{,}5$.",
+       "check": "60/40==1.5"
+      },
+      {
+       "level": 2,
+       "q": "80 km yol 5 saat sürüyor. 12 saatte kaç km?",
+       "space": {
+        "type": "grid",
+        "mm": 30
+       },
+       "answer": "192 km",
+       "solution": [
+        "$80 \\div 5 = 16$",
+        "$16 \\cdot 12 = 192$"
+       ],
+       "check": [
+        "80/5==16",
+        "16*12==192"
+       ]
+      },
+      {
+       "level": 1,
+       "q": "2 kalem 14 lira. 1 kalem kaç lira?",
+       "space": {
+        "type": "grid",
+        "mm": 20
+       },
+       "answer": "7 lira",
+       "solution": "$14 \\div 2 = 7$",
+       "check": "14/2==7"
+      },
+      {
+       "level": 3,
+       "full": true,
+       "q": "Grafiğe bak. Can aynı hızla iki hafta sürerse Ece'nin bir haftalık yolunun kaç katını gider?",
+       "space": {
+        "type": "grid",
+        "mm": 30
+       },
+       "answer": "3 katını",
+       "solution": [
+        "Can iki haftada $36 \\cdot 2 = 72$ km gider.",
+        "$72 \\div 24 = 3$"
+       ],
+       "check": [
+        "36*2==72",
+        "72/24==3"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "Oran sabitse doğru orantı vardır."
+ ],
+ "selfcheck": [
+  "Orantı sabitini bulurum."
+ ],
+ "sources": [
+  "Örnek veri: kurgudur."
+ ],
+ "unsourced": "Bu, biçimi gösteren örnek föydür; içeriği edupedia ile denetlenmemiştir."
+}

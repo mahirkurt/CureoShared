@@ -1,0 +1,108 @@
+/* Educational Materials — A4 baskı sistemi (Carbon tokenları, IBM Plex). Renkler build.py'den --a*, --b* olarak gelir. */
+:root{--ink:#161616;--ink2:#525252;--g10:#f4f4f4;--g20:#e0e0e0;--g30:#c6c6c6;--g50:#8d8d8d;--ok:#0e6027;--ok10:#defbe6;--no:#a2191f;--no10:#fff1f1}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:210mm 297mm;margin:17mm 15mm 19mm;
+  @bottom-left{content:var(--foot);font:400 8pt "IBM Plex Sans";color:#525252;vertical-align:top;padding-top:4mm}
+  @bottom-right{content:counter(page) " / " counter(pages);font:600 8pt "IBM Plex Sans";color:#161616;vertical-align:top;padding-top:4mm}}
+@page cover{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:400 10.5pt/1.5 "IBM Plex Sans",sans-serif;color:var(--ink);font-variant-numeric:lining-nums;hyphens:manual}
+p{orphans:3;widows:3}
+b,strong{font-weight:600}
+.katex{font-size:1.08em}
+/* ---- kapak ---- */
+.cover{page:cover;width:210mm;height:296.9mm;position:relative;display:grid;grid-template-rows:174mm 1fr;overflow:hidden;break-after:page}
+.cover-top{background:var(--a80);color:#fff;padding:15mm;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.cover-meta{display:flex;gap:7mm;font-size:10.5pt;font-weight:600}
+.cover-meta span+span{font-weight:400;color:var(--a20)}
+.cover h1{font-weight:300;font-size:46pt;line-height:1.06;letter-spacing:-.02em;margin-top:auto;max-width:165mm;text-wrap:balance;position:relative}
+.cover .lede{font-size:14pt;line-height:1.4;font-weight:400;color:var(--a20);max-width:128mm;margin-top:5mm;text-wrap:balance;position:relative}
+.hero{position:absolute;right:13mm;top:22mm;width:78mm;height:78mm;color:var(--a30)}
+.hero svg{width:100%;height:100%;display:block}.hero svg [fill="none"]{fill:none}.hero.pic svg{fill:currentColor}
+.hero.wide{left:15mm;right:15mm;width:auto;height:auto;top:34mm;background:#fff;color:var(--ink);padding:7mm 8mm}
+.hero.wide svg{height:auto}
+.cover-bottom{padding:10mm 15mm 13mm;display:grid;grid-template-columns:1fr 52mm;column-gap:12mm;grid-template-rows:1fr auto}
+.cover-bottom h2{font-size:11pt;font-weight:600;color:var(--a70);margin-bottom:3mm}
+.goals{list-style:none;display:grid;gap:2.6mm}.goals li{display:grid;grid-template-columns:7mm 1fr;font-size:10.5pt;line-height:1.42}
+.goals li b{color:var(--a60)}
+.facts dt{font-size:8.5pt;color:var(--ink2)}.facts dd{font-weight:600;margin-bottom:2.6mm;font-size:10.5pt}
+.who{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr 1fr;gap:8mm;font-size:9pt;color:var(--ink2)}
+.who span{border-bottom:.35mm solid var(--g50);padding-bottom:1.6mm}
+/* ---- ızgara: 26mm ray + 148mm ana sütun ---- */
+.row{display:grid;grid-template-columns:26mm 148mm;column-gap:6mm;margin-top:6mm}
+.rail{font-size:9pt;line-height:1.35;color:var(--a70);font-weight:600;padding-top:.6mm}
+.rail small{display:block;font-weight:400;font-size:8.5pt;color:var(--ink2)}
+.rail .pic{width:13mm;height:13mm;margin-bottom:1.5mm;display:block}.rail .pic svg{width:100%;height:100%;fill:var(--a60)}
+.rail .pic.moji{width:15mm;height:15mm}
+.sec{border-top:.7mm solid var(--a60);padding-top:3.5mm;margin-top:13mm;break-inside:avoid;break-after:avoid}
+.cover+.sec,.sec.np{margin-top:0}.np{break-before:page}
+.sec .rail{font-size:27pt;font-weight:300;line-height:1;color:var(--a60);padding:0}
+.sec h2{font-weight:400;font-size:21pt;line-height:1.18;letter-spacing:-.01em;text-wrap:balance}
+.sec .intro{font-size:12pt;line-height:1.45;color:var(--ink2);margin-top:2.2mm;max-width:132mm;text-wrap:pretty}
+.main>p{max-width:136mm;text-wrap:pretty}.main>p+p{margin-top:2.6mm}
+.main h3{font-size:12.5pt;font-weight:600;line-height:1.3;margin-bottom:1.6mm}
+ul.b{list-style:none;display:grid;gap:1.6mm;max-width:136mm}ul.b li{padding-left:5mm;position:relative}
+ul.b li:before{content:"";position:absolute;left:0;top:.62em;width:1.7mm;height:1.7mm;background:var(--a60)}
+.keep,.rule,.figure,.mis,.tip,.terms,.compare{break-inside:avoid}
+.follow{break-before:avoid}
+/* terimler */
+.terms dl{display:grid;grid-template-columns:auto 1fr;border-top:.25mm solid var(--g30)}
+.terms dl>div{display:contents}.terms dt,.terms dd{padding:2mm 0;border-bottom:.25mm solid var(--g30)}
+.terms dt{font-weight:600;color:var(--a70);max-width:47mm;padding-right:7mm}
+/* kural */
+.rule .main{background:var(--a10);padding:5mm 6mm}
+.rule .f{font-size:15pt;margin:3mm 0 3.5mm;color:var(--a80)}.rule .f .katex-display{margin:.2em 0;text-align:left}.rule .f .katex-display>.katex{text-align:left}
+/* figür */
+.figure svg.fig{display:block;font-family:"IBM Plex Sans"}
+.figure .cap,.imgcap{font-size:9pt;line-height:1.4;color:var(--ink2);margin-top:2.4mm;max-width:136mm}.cap b{color:var(--ink)}
+.figure .ttl{font-weight:600;font-size:10.5pt;margin-bottom:2.5mm}
+.chart{width:148mm}.figure img{display:block;max-width:100%;max-height:95mm}
+table.t{border-collapse:collapse;width:100%;font-size:10pt}table.t th{background:var(--a80);color:#fff;text-align:left;font-weight:600;padding:2mm 3mm}
+table.t td{padding:2mm 3mm;border-bottom:.25mm solid var(--g30);vertical-align:top}table.t td:first-child{font-weight:600}
+table.t td.hl{background:var(--a10);font-weight:600;color:var(--a80)}table.t.c th:not(:first-child),table.t.c td:not(:first-child){text-align:center}
+.flow{display:flex;gap:0}.flow div{flex:1;background:var(--a10);padding:3mm 3mm 3mm 6mm;font-size:9.5pt;line-height:1.35;clip-path:polygon(0 0,calc(100% - 3mm) 0,100% 50%,calc(100% - 3mm) 100%,0 100%,3mm 50%);margin-right:-1.4mm}
+.flow div:last-child{margin-right:0}.flow div{min-width:0}.flow div:first-child{clip-path:polygon(0 0,calc(100% - 3mm) 0,100% 50%,calc(100% - 3mm) 100%,0 100%);padding-left:3.5mm}
+.flow b{display:block;color:var(--a70)}
+/* çözümlü örnek */
+.ex .main{border-top:.35mm solid var(--ink);padding-top:2.6mm}
+.ex.whole{break-inside:avoid}
+.q{font-size:11pt;line-height:1.48;font-weight:500;max-width:140mm;margin-bottom:3mm}
+.steps{counter-reset:s}
+.step{counter-increment:s;display:grid;grid-template-columns:7mm 72mm 1fr;column-gap:3mm;padding:2.1mm 0;border-top:.25mm solid var(--g20);break-inside:avoid;align-items:baseline}
+.step:before{content:counter(s);font-weight:600;color:var(--a60)}
+.step .why{font-size:9.5pt;line-height:1.42;color:var(--ink2)}
+.step.nowhy{grid-template-columns:7mm 1fr}
+.ans{display:grid;grid-template-columns:auto 1fr;gap:4mm;background:var(--a10);padding:2.6mm 4mm;margin-top:1.5mm;break-inside:avoid;break-before:avoid;align-items:baseline}
+.ans>b:first-child{color:var(--a70);font-size:9.5pt}.ans .v{font-weight:600}
+.verify{font-size:9.5pt;color:var(--ink2);margin-top:2.2mm;break-before:avoid}.verify b{color:var(--ink)}
+.blank{display:inline-block;min-width:16mm;border-bottom:.35mm solid currentColor;height:1em;vertical-align:baseline}
+/* hata / ipucu / karşılaştırma */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.two>div{padding:3.4mm 4mm}.two .x{background:var(--no10)}.two .v{background:var(--ok10)}
+.two .h{font-weight:600;font-size:9.5pt;display:flex;align-items:center;gap:1.6mm;margin-bottom:1mm}
+.two .x .h{color:var(--no)}.two .v .h{color:var(--ok)}.two svg.m{width:3.6mm;height:3.6mm}
+.mis .because{margin-top:2.4mm;max-width:136mm}
+.tip .main{background:var(--g10);padding:3.6mm 5mm}
+.compare .two>div{background:none;border-top:.7mm solid var(--a60);padding:2.4mm 0 0}.compare .two>div+div{border-color:var(--b60)}
+.compare .two h3{color:var(--a70)}.compare .two>div+div h3{color:var(--b70)}.compare .two>div+div li:before{background:var(--b60)}
+/* alıştırmalar */
+.drill{margin-top:6mm}.drill.cols{display:grid;grid-template-columns:1fr 1fr;column-gap:10mm}
+.item{display:grid;grid-template-columns:9mm 1fr;padding:3mm 0 3.5mm;border-top:.25mm solid var(--g30);break-inside:avoid;align-content:start}
+.item.full{grid-column:1/-1}
+.item .n{font-weight:600;font-size:12pt;line-height:1.3;color:var(--a60)}
+.lv{display:flex;align-items:center;gap:.8mm;font-size:8.5pt;color:var(--ink2);margin-bottom:.8mm}.lv i{width:2.1mm;height:2.1mm;border:.3mm solid var(--a60)}.lv i.on{background:var(--a60)}.lv span{margin-left:1mm}
+.opts{list-style:none;display:grid;grid-template-columns:repeat(var(--oc,2),1fr);gap:1.4mm 6mm;margin-top:2.2mm}
+.opts li{display:grid;grid-template-columns:6.6mm 1fr;align-items:baseline}.opts li b{width:4.8mm;height:4.8mm;border:.3mm solid var(--g50);border-radius:50%;font-size:8pt;text-align:center;line-height:4.3mm;font-weight:600}
+.item .figure{margin-top:2.5mm}.space{display:block;width:100%;margin-top:3mm}
+.legend{font-size:9pt;color:var(--ink2);display:flex;gap:6mm}.legend .lv{margin:0}
+/* çözümler */
+.sols{columns:2;column-gap:10mm;margin-top:5mm}
+.sol{break-inside:avoid;display:grid;grid-template-columns:9mm 1fr;padding:2.6mm 0;border-top:.25mm solid var(--g30);font-size:9.5pt;line-height:1.45}
+.sol .n{font-weight:600;font-size:11pt;line-height:1.3;color:var(--a60)}.sol .v{font-weight:600}.sol p+p{margin-top:1mm}.sol p.v{margin-top:1.4mm;color:var(--a80)}
+.self{border-collapse:collapse;width:100%}.self th{font-size:8.5pt;font-weight:400;color:var(--ink2);padding:0 0 1.6mm;width:22mm}.self th:first-child{width:auto}
+.self td{border-top:.25mm solid var(--g30);padding:2.4mm 0;text-align:center}.self td:first-child{text-align:left;padding-right:6mm}.self i{display:inline-block;width:4.4mm;height:4.4mm;border:.35mm solid var(--g50)}
+.src{font-size:8.5pt;line-height:1.5;color:var(--ink2)}.src p{overflow-wrap:anywhere}.src h3{font-size:9.5pt;color:var(--ink);margin:3mm 0 .8mm}.src h3:first-child{margin-top:0}
+/* mürekkep tasarrufu */
+.eco .cover-top{background:#fff;color:var(--ink);border-bottom:.7mm solid var(--a60)}.eco .cover-top .lede,.eco .cover-meta span+span{color:var(--ink2)}.eco .hero.pic{color:var(--a60)}
+.eco .rule .main,.eco .ans,.eco .tip .main,.eco .flow div{background:#fff;outline:.3mm solid var(--a60)}.eco .flow div{clip-path:none!important;margin:0 1mm 0 0}.eco .two>div{background:#fff!important}
+.eco table.t th{background:#fff;color:var(--a80);border-bottom:.5mm solid var(--a80)}.eco table.t td.hl{background:#fff}

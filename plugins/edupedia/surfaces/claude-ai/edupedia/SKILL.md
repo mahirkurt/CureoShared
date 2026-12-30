@@ -2,7 +2,7 @@
 name: edupedia
 description: "Türkiye Yüzyılı Maarif Modeli kazanımlarına dayalı konu anlatımı ve resmî şablona göre deneme sınavı hazırlar, HTML, PDF veya DOCX indirme bağlantısı verir. Ders materyali, LGS veya TYT denemesi isteklerinde kullan."
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # edupedia
