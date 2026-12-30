@@ -1,0 +1,20 @@
+{
+  "name": "cureoshared",
+  "interface": {
+    "displayName": "CureoShared"
+  },
+  "plugins": [
+    {
+      "name": "edupedia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/edupedia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}

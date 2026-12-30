@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "edupedia": {
+      "type": "http",
+      "url": "https://edupedia.cureonics.com/mcp"
+    },
+    "maarif-mufredat": {
+      "type": "http",
+      "url": "https://mufredat.cureonics.com/mcp"
+    },
+    "egitim-kaynak": {
+      "type": "http",
+      "url": "https://egitim-kaynak.cureonics.com/mcp"
+    }
+  }
+}

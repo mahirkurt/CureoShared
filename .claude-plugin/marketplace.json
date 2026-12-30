@@ -1,0 +1,34 @@
+{
+  "name": "cureoshared",
+  "description": "Cureonics'in herkese açık eklenti kataloğu.",
+  "owner": {
+    "name": "Cureonics",
+    "url": "https://cureonics.com"
+  },
+  "plugins": [
+    {
+      "name": "edupedia",
+      "displayName": "Edupedia",
+      "source": "./plugins/edupedia",
+      "version": "2.0.0",
+      "description": "Türkiye Yüzyılı Maarif Modeli kazanımlarına dayalı konu anlatımı ve resmî şablona göre deneme sınavı hazırlar. Edupedia MCP, materyali kalite kapılarından geçirir ve HTML, PDF veya DOCX indirme bağlantısı sağlar.",
+      "author": {
+        "name": "Cureonics",
+        "url": "https://cureonics.com"
+      },
+      "category": "education",
+      "keywords": [
+        "education",
+        "maarif",
+        "meb",
+        "turkiye-yuzyili-maarif-modeli",
+        "carbon-design-system",
+        "curriculum",
+        "kazanim-izlenebilir",
+        "lgs",
+        "tyt",
+        "turkiye"
+      ]
+    }
+  ]
+}
